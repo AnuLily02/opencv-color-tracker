@@ -5,7 +5,7 @@ A real-time computer vision project built with **Python**, **OpenCV**, and **Num
 No external webcam or physical servo motors are required to run and test the vision pipeline.
 
 ---
-
+ 
 ## How It Works
 
 1. **Laptop Camera Capture:** Reads live video frames from the built-in camera (`cv2.VideoCapture(0)`) and mirrors the image horizontally (`cv2.flip`) so left/right movement feels natural on screen.
