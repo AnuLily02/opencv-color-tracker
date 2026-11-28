@@ -79,7 +79,7 @@ pip freeze > requirements.txt
 
 * **Laptop Camera Feed:** Shows a center crosshair, a green dot on the detected object's center `(cx, cy)`, a line connecting center to target, and live status text (`PAN LEFT`, `PAN RIGHT`, `TILT UP`, `TILT DOWN`, or `CENTERED`).
 * **Red Mask:** Shows a black-and-white view of what the color filter detects—white for matching red areas and black for everything else.
-
+ 
 ---
 
 ## Future Improvements
